@@ -1,0 +1,88 @@
+.app {
+  max-width: 400px;
+  margin: 60px auto;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #333;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input-tarefa {
+  width: 70%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px 0 0 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.btn-adicionar {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-adicionar:hover {
+  background-color: #45a049;
+}
+
+.lista-tarefas {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tarefa {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  margin: 8px 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tarefa:hover {
+  background-color: #f1f1f1;
+}
+
+.concluida {
+  text-decoration: line-through;
+  color: #888;
+  background-color: #e6ffe6;
+}
+
+.btn-remover {
+  background-color: #ff5c5c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-remover:hover {
+  background-color: #e53935;
+}
